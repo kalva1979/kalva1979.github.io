@@ -1,7 +1,13 @@
 # main links
 main:
-  - title: "Quick-Start Guide"
-    url: https://mmistakes.github.io/minimal-mistakes/docs/quick-start-guide/
+  - title: "Categories"
+    url: /categories/
+  - title: "Tags"
+    url: /tags/
+  - title: "About"
+    url: /about/
+  # - title: "Quick-Start Guide"
+  # url: https://mmistakes.github.io/minimal-mistakes/docs/quick-start-guide/
   # - title: "About"
   #   url: https://mmistakes.github.io/minimal-mistakes/about/
   # - title: "Sample Posts"
@@ -10,3 +16,16 @@ main:
   #   url: /collection-archive/
   # - title: "Sitemap"
   #   url: /sitemap/
+
+# 왼쪽 사이드바 트리 메뉴 예시
+docs:
+  - title: "개발 공부"
+    children:
+      - title: "Database"
+        url: /categories/#database
+      - title: "Backend"
+        url: /categories/#backend
+  - title: "트러블슈팅"
+    children:
+      - title: "Git & GitHub"
+        url: /categories/#git-github

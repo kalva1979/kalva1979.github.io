@@ -300,6 +300,8 @@ defaults:
     values:
       layout: single
       author_profile: true   # 왼쪽 프로필 표시
+      sidebar:
+        nav: "docs"          # navigation.yml에 작성한 그룹 이름
       read_time: true        # 예상 읽기 시간 표시
       comments: true         # 댓글 기능 활성화 (추후 Giscus/Disqus 연동 시)
       share: true            # SNS 공유 버튼 표시
