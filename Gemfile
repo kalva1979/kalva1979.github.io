@@ -1,8 +1,6 @@
 ﻿source "https://rubygems.org"
 
 gem "jekyll", "~> 4.3"
-gem "minimal-mistakes-jekyll"
-
 # Ruby 3.4 필수 추가 Gem
 gem "webrick"
 gem "csv"

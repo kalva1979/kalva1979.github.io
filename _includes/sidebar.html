@@ -1,21 +1,15 @@
-{% assign locale = include.locale | default: site.locale %}
-{% if page.author_profile or layout.author_profile or page.sidebar %}
-  <div class="sidebar sticky">
-  {% if page.author_profile or layout.author_profile %}{% include author-profile.html locale=locale %}{% endif %}
-  {% if page.sidebar %}
-    {% for s in page.sidebar %}
-      {% if s.image %}
-        <img src="{{ s.image | relative_url }}"
-             alt="{% if s.image_alt %}{{ s.image_alt }}{% endif %}">
-      {% endif %}
-      {% if s.title %}<h3>{{ s.title }}</h3>{% endif %}
-      {% if s.text %}{{ s.text | markdownify }}{% endif %}
-      {% if s.nav %}{% include nav_list locale=locale nav=s.nav %}{% endif %}
-    {% endfor %}
-    {% if page.sidebar.nav %}
-      {% include nav_list locale=locale nav=page.sidebar.nav %}
-    {% endif %}
-  {% endif %}
-  {% include sidebar-custom.html %}
+<aside class="sidebar">
+  <div class="container sidebar-sticky">
+    <div class="sidebar-about">
+      <h1><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
+      <p class="lead">{{ site.description }}</p>
+    </div>
+    <nav class="sidebar-nav" aria-label="주 메뉴">
+      <a class="sidebar-nav-item{% if page.url == '/' %} active{% endif %}" href="{{ '/' | relative_url }}">홈</a>
+      <a class="sidebar-nav-item{% if page.url contains '/categories' %} active{% endif %}" href="{{ '/categories/' | relative_url }}">카테고리</a>
+      <a class="sidebar-nav-item{% if page.url contains '/tags' %} active{% endif %}" href="{{ '/tags/' | relative_url }}">태그</a>
+      <a class="sidebar-nav-item" href="https://github.com/kalva1979">GitHub</a>
+    </nav>
+    <p>© {{ site.time | date: '%Y' }} {{ site.name | default: site.title }}</p>
   </div>
-{% endif %}
+</aside>

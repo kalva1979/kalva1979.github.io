@@ -5,14 +5,6 @@
 # For technical reasons, this file is *NOT* reloaded automatically when you use
 # `jekyll serve`. If you change this file, please restart the server process.
 
-# Theme Settings
-#
-# Review documentation to determine if you should use `theme` or `remote_theme`
-# https://mmistakes.github.io/minimal-mistakes/docs/quick-start-guide/#installing-the-theme
-
-theme                    : "minimal-mistakes-jekyll"
-remote_theme             : "mmistakes/minimal-mistakes"
-minimal_mistakes_skin    : "dark" # "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise", "catppuccin_latte", "catppuccin_mocha"
 
 # Site Settings
 locale                   : "ko-KR"
@@ -297,13 +289,9 @@ defaults:
       path: ""
       type: posts
     values:
-      layout: single
-      author_profile: true   # 왼쪽 프로필 표시
-      sidebar:
-        nav: "docs"          # navigation.yml에 작성한 그룹 이름
-      read_time: true        # 예상 읽기 시간 표시
-      comments: true         # 댓글 기능 활성화 (추후 Giscus/Disqus 연동 시)
-      share: true            # SNS 공유 버튼 표시
-      related: true          # 하단 관련 글 추천 표시
-      toc: true              # 오른쪽에 게시글 목차(Table of Contents) 자동 생성
-      toc_sticky: true       # 스크롤을 내려도 목차가 화면에 따라오도록 고정
+      layout: post
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: page
